@@ -1,0 +1,45 @@
+#utworzenie srodowiska wirtualnego
+C:\Users\LENOVO\djangoblog>python -m venv myvenv
+
+#aktywowanie srodowiska wirtualnego
+C:\Users\LENOVO\djangoblog\myvenv\Scripts>activate
+
+#aktualzacja srodowiska python a w szczegolnosci pakietu pip
+C:\Users\LENOVO\djangoblog\myvenv\Scripts>python -m pip install --upgrade pip
+
+#instalowanie Django
+(myvenv) C:\Users\LENOVO\djangoblog>myvenv\Scripts>pip install Django
+
+#sprawdzanie co jest zainstalowane
+(myvenv) C:\Users\LENOVO\djangoblog>myvenv\Scripts>pip list
+
+# start nowego projektu
+C:\Users\LENOVO\djangoblog>django-admin startproject myssite .
+
+# polaczenie baz danych
+(myvenv) C:\Users\LENOVO\djangoblog>python manage.py migrate
+
+#uruchamianie serwera
+(myvenv) C:\Users\LENOVO\djangoblog>python manage.py runserver
+
+#startowanie aplikacji
+(myvenv) C:\Users\LENOVO\djangoblog>python manage.py startapp blog
+
+#podlaczenie modelu
+(myvenv) C:\Users\LENOVO\djangoblog>python manage.py makemigrations blog
+
+#umieszczenie modelu w bazie
+(myvenv) C:\Users\LENOVO\djangoblog>python manage.py migrate blog
+
+#tworzenie administratora
+(myvenv) C:\Users\LENOVO\djangoblog>python manage.py createsuperuser
+
+Admin:
+Nazwa: Lenovo
+email: lenovo@example.pl
+Password: 123qwe
+
+Uzytkownik 1:
+Nazwa: tomek
+email: 
+Password: 1T2w3e4r
